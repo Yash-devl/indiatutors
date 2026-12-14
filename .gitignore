@@ -10,3 +10,6 @@
 /.claude/launch.json
 /.phpunit.result.cache
 /incoming-photos
+
+# Private handover notes — contain credentials; the repo is PUBLIC. Never commit.
+/docs/handover/
